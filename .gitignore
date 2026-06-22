@@ -1,0 +1,44 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow / Keras Models
+*.h5
+*.keras
+
+# Pickle Files
+*.pkl
+
+# Logs
+*.log
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Temporary Files
+temp/
+tmp/
+
+# Dataset Files (optional)
+datasets/
+dataset/
+
+# Large CSV Files (optional)
+*.zip
